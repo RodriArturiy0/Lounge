@@ -49,11 +49,11 @@ h2 {
 }
 
 #elixirs h3 {
-    color: red;
+    color: orangered;
 }
 
 #footer {
-    font-size: 90%;
+    font-size: 85%;
     text-align: center;
     line-height: normal;
     clear: both;
